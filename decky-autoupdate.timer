@@ -1,0 +1,11 @@
+[Unit]
+Description=Check for a new Decky Loader release
+
+[Timer]
+# After every boot, and every 3 hours. Persistent catches up after sleep or power off.
+OnBootSec=5min
+OnCalendar=*-*-* 00/3:00:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
